@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ScriptWave Outreach</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1F2A44">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="nav" id="nav" hidden>
+  <a class="brand" href="#today">ScriptWave <span>Outreach</span></a>
+  <nav aria-label="Main">
+    <a href="#today" data-tab="today"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Today</a>
+    <a href="#colleges" data-tab="colleges"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5zM7 12v5c3 2.5 7 2.5 10 0v-5M21 9v6"/></svg>Colleges</a>
+    <a href="#trips" data-tab="trips"><svg viewBox="0 0 24 24"><path d="M6 20c-6 0-6-7 0-7h12c5 0 5-7 0-7H9M9 6a2 2 0 1 0-4 0 2 2 0 0 0 4 0zM19 20a2 2 0 1 0-4 0 2 2 0 0 0 4 0z"/></svg>Trips</a>
+    <a href="#students" data-tab="students"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-9 16-9 16 0"/></svg>Students</a>
+  </nav>
+  <button class="sync" id="sync" type="button" data-act="refresh" aria-live="polite"></button>
+</header>
+<div id="notice"></div>
+<main id="main" tabindex="-1"></main>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<dialog id="qr" aria-labelledby="qr-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>This app needs JavaScript turned on.</noscript>
+<script src="config.js"></script>
+<script src="assets/qrcode.js"></script>
+<script src="assets/sample.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

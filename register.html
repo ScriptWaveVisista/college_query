@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Join the ScriptWave coding demo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1F2A44">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="public">
+<main class="join">
+  <section class="join-intro">
+    <p class="brand">ScriptWave</p>
+    <h1>Practise coding before your placement tests</h1>
+    <p class="lead" id="where">Coding labs and mock tests you can use on your own time.</p>
+    <dl>
+      <div><dt>Free demo</dt><dd>See the labs and mock tests in a live session. You pay nothing.</dd></div>
+      <div><dt>Coding Pass, <span id="price">₹199</span> for one year</dt><dd>One year of coding labs and mock tests, with the hands-on seminar included.</dd></div>
+    </dl>
+    <p class="small">Joining is your choice. It has no effect on your marks, attendance or exams.</p>
+  </section>
+  <section class="join-form" id="join-form">
+    <div id="sample-note"></div>
+    <form id="form" novalidate>
+      <h2>Sign up</h2>
+      <fieldset class="choice">
+        <legend>What would you like?</legend>
+        <label><input type="radio" name="interest" id="i-demo" value="Free demo" checked><span>Free demo</span></label>
+        <label><input type="radio" name="interest" id="i-pass" value="Coding Pass"><span>₹199 Coding Pass</span></label>
+      </fieldset>
+      <label class="field">Full name<input id="name" name="name" autocomplete="name" maxlength="80" required></label>
+      <label class="field">Mobile number<input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="16" placeholder="10 digits" required></label>
+      <label class="field" id="college-field">College and town<input id="college" name="college" maxlength="120" required></label>
+      <div class="two">
+        <label class="field">Course<input id="course" name="course" maxlength="60" placeholder="B.Tech CSE, B.Sc, BCA"></label>
+        <label class="field">Year<select id="year" name="year"><option value="">Choose</option><option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>PG</option></select></label>
+      </div>
+      <label class="field">Email <em>(optional)</em><input id="email" name="email" type="email" autocomplete="email" maxlength="120"></label>
+      <label class="hp" aria-hidden="true">Website<input id="website" name="website" tabindex="-1" autocomplete="off"></label>
+      <label class="tick"><input type="checkbox" id="agreed" name="agreed"><span>ScriptWave may contact me about this demo and the Coding Pass. I am 18 or older, or my parent or guardian agrees.</span></label>
+      <p class="error" id="error" role="alert"></p>
+      <button class="btn primary wide" id="send" type="submit">Sign up</button>
+      <p class="small">No payment is taken on this page. Your details are used only for this, and you can ask us to delete them at any time.</p>
+    </form>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="assets/register.js"></script>
+</body>
+</html>
