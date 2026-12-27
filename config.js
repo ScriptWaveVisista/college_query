@@ -2,7 +2,7 @@
 window.SW_CONFIG = {
   // Paste the web app address from Apps Script here. It ends in /exec.
   // While this is empty, the app shows made-up sample data.
-  API_URL: "",
+  API_URL: "https://script.google.com/macros/s/AKfycbwsQbVdXwJ-DzODTFwVwyQlRizFDTtfTvMNo5Byh8a32I-7byxXugfWMeMlQ3WAEfUpJg/exec",
 
   HOME: "Dhone, Andhra Pradesh 518222",   // where your trips start
   PASS_PRICE: 199,                          // rupees
